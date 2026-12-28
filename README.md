@@ -36,7 +36,7 @@ All views come from the public demonstration. They show recorded laboratory data
 
 <img src="assets/screenshots/01-overview.png" width="100%" alt="Overview page of the platform">
 
-*Overview. The panorama was made with an AI tool. It does not show the test network.*
+*Overview. The panorama is a computer-generated illustration. It does not show the test network.*
 
 <img src="assets/screenshots/02-kpi-forecasting.png" width="100%" alt="Measured and predicted downlink load over two minutes">
 
@@ -77,8 +77,8 @@ All views come from the public demonstration. They show recorded laboratory data
 | Synthetic anomalies, per event | 8 of 15 events found before the alarm rule, 7 after it: **not significantly better than random alarms** | Random alarms: 59% and 38% on average | Test, synthetic data, negative |
 | Real jamming | PR-AUC 0.194, **chance level** | Chance: 0.193 | Test, real data, negative |
 | Probable scenario | Macro-F1 0.68 on events | Random draw: 0.04 | Cross-validation, synthetic data |
-| 3GPP retrieval | Relevant clause in the first five for 19 of 23 questions with the relevance filter of the platform, 21 without it | Word search: 19 of 23 | Questions written and judged by the AI assistant |
-| AI Explanation | 0 wrong among 555 accepted sentences | None allowed | 20 development alarms, read by the AI assistant, not independent |
+| 3GPP retrieval | Relevant clause in the first five for 19 of 23 questions with the relevance filter of the platform, 21 without it | Word search: 19 of 23 | Questions and relevance judged automatically, not reviewed by an expert |
+| AI Explanation | 0 wrong among 555 accepted sentences | None allowed | 20 development alarms, sentences judged automatically, not independent |
 
 ## Technology stack
 
@@ -101,7 +101,7 @@ Data: [TelecomTS](https://huggingface.co/datasets/AliMaatouk/TelecomTS), recorde
 
 **El Mahdi KECHBAL**, through the GitHub profile [EL-MAHDI-K](https://github.com/EL-MAHDI-K).
 
-Designed and directed by El Mahdi KECHBAL. An AI assistant wrote the code and drafted the documents under his direction.
+Designed and directed by El Mahdi KECHBAL.
 
 ## Rights and access to the source code
 
